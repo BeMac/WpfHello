@@ -6,11 +6,15 @@
         xmlns:local="clr-namespace:WpfHello"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid>
-        <TextBox HorizontalAlignment="Center" TextWrapping="Wrap" Text="Happy Little Text Box" VerticalAlignment="Center" Width="120"/>
-        <Image x:Name="SkeletonImage" HorizontalAlignment="Left" Visibility="Hidden" Height="100" Margin="118,73,0,0" VerticalAlignment="Top" Width="100" Source="C:\_b\Brian\WpfHello\WpfHello\Images\Skeleton.jpg"/>
-        <Button Click="Btn_Skeleton_Click" Content="Skeleton" HorizontalAlignment="Left" Margin="178,262,0,0" VerticalAlignment="Top">
+    <Grid>        
+        <Image x:Name="Img_Skeleton" HorizontalAlignment="Left" Visibility="Hidden" Height="100" Margin="318,73,0,0" VerticalAlignment="Top" Width="100" Source="C:\_b\Brian\WpfHello\WpfHello\Images\Skeleton.jpg"/>
+        <Image x:Name="Img_Needle" HorizontalAlignment="Left" Visibility="Hidden" Height="100" Margin="218,73,0,0" VerticalAlignment="Top" Width="100" Source="C:\_b\Brian\WpfHello\WpfHello\Images\Needle.jpg"/>
+        <Button Click="Btn_Skeleton_Click" Content="Skeleton" HorizontalAlignment="Left" Margin="21,301,0,0" VerticalAlignment="Top">
         </Button>
+        <Button Click="Btn_Needle_Click" Content="Needle" HorizontalAlignment="Left" Margin="25,276,0,0" VerticalAlignment="Top">
+        </Button>        
+        <Image HorizontalAlignment="Left" Height="100" Margin="555,99,0,0" VerticalAlignment="Top" Width="100"/>
+        <Image Margin="590,146,210,288" Source="/Images/Needle.jpg" Stretch="Fill"/>
 
     </Grid>
 </Window>

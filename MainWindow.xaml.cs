@@ -22,15 +22,16 @@ namespace WpfHello
         }
         private void Btn_Skeleton_Click(object sender, RoutedEventArgs e)
         {
-            if (SkeletonImage.Visibility == Visibility.Visible)
-            {
-                SkeletonImage.Visibility = Visibility.Hidden;
-            }
-            else
-            {
-                SkeletonImage.Visibility = Visibility.Visible;
-            }
+            Img_Skeleton.Visibility = Img_Skeleton.Visibility == Visibility.Visible
+                ? Visibility.Hidden
+                : Visibility.Visible;
+        }
 
+        private void Btn_Needle_Click(object sender, RoutedEventArgs e)
+        {
+            Img_Needle.Visibility = Img_Needle.Visibility == Visibility.Visible
+                ? Visibility.Hidden
+                : Visibility.Visible;
         }
     }    
 }
